@@ -1,0 +1,66 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #16213e, #0f3460 45%, #030b18);
+  font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  color: #f8f9fa;
+}
+
+.container {
+  width: min(92vw, 480px);
+  text-align: center;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  backdrop-filter: blur(6px);
+}
+
+h1 {
+  margin-top: 0;
+  letter-spacing: 1px;
+}
+
+.panel {
+  display: flex;
+  justify-content: space-around;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+#game {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background: #111;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: #d8d8d8;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(90deg, #1abc9c, #16a085);
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
